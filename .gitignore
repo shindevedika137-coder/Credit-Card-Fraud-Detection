@@ -1,0 +1,14 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Dataset files
+01_Dataset/*.csv
+
+# Temporary files
+*.log
+.DS_Store

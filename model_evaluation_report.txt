@@ -1,0 +1,35 @@
+CREDIT CARD FRAUD DETECTION
+MODEL EVALUATION REPORT
+
+Model: Random Forest Classifier
+
+Dataset:
+Original Records: 284807
+Cleaned Records: 283726
+
+Training Records: 226980
+Testing Records: 56746
+
+MODEL PERFORMANCE:
+
+Genuine Transactions:
+Precision: 1.00
+Recall: 1.00
+F1-Score: 1.00
+
+Fraud Transactions:
+Precision: 0.95
+Recall: 0.73
+F1-Score: 0.82
+
+Confusion Matrix:
+[[56647     4]
+ [   26    69]]
+
+Average Precision (PR-AUC):
+0.8012
+
+Conclusion:
+The Random Forest model successfully identifies many
+fraudulent transactions. However, some fraud cases
+are still missed. Further model improvement is possible.
